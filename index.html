@@ -82,7 +82,7 @@ label.hint{color:var(--mute);font-size:15px}
 var base=[
 ["Supervivencia de un GEO","Miguel Jarque","#8c2f39","Supervivencias_de_un_GEO"],
 ["Este es tu momento","Javier Iriondo","#c9a227","Este_es_tu_momento"],
-["Esa vocecita de tu cabeza","Mo Gawdat","#c9a227"],
+["Esa vocecita de tu cabeza","Mo Gawdat","#c9a227","Esa vocecita de tu cabeza"],
 ["Buscadores de suerte","Nuria Pérez","#2f4858","Buscadores_de_suerte"],
 ["Hábitos atómicos","James Clear","#6a4c93","habitos_atomicos"],
 ["Meditaciones","Marco Aurelio","#7a5230"],
@@ -96,6 +96,7 @@ var base=[
 ["Cómo construir la autodisciplina","Martin Meadows","#b5651d"],
 ["El monje que vendió su Ferrari","Robin Sharma","#4a5759","El_monje_que_vendio_su_ferrari"],
 ["El precio de no ser tú","Pablo André Hodel","#6b705c","el_precio_de_no_ser_tu"],
+["La ley de la atracción","Esther y Jerry Hicks","#b5651d"],
 ["Revolución","Arturo Pérez-Reverte","#9c2c5a"],
 ["La genealogía de la moral","Friedrich Nietzsche","#8c2f39","la_genealogia_de_la_moral"],
 ["Más allá del bien y del mal","Friedrich Nietzsche","#8c2f39"],
@@ -125,20 +126,23 @@ var base=[
 ["Averno","Louise Glück","#9c2c5a","Averno"],
 ["El arte de amar","Erich Fromm","#1d3557","El_arte_de_amar"],
 ["Metafísica de los tubos","Amélie Nothomb","#b5651d","Metafísica de los tubos"],
+["Al amigo que no me salvó la vida","Hervé Guibert","#5b8e7d"],
+["El mito de Sísifo","Albert Camus","#6a4c93"],
+["Un mundo feliz","Aldous Huxley","#2a7f62"],
 ["El lobo estepario","Hermann Hesse","#4a5759","el lobo estepario"],
 ["Metamorfosis","Franz Kafka","#6b705c"],
 ["Los hermanos Karamazov","Fiódor Dostoievski","#8c2f39"],
 ["Trafalgar","Benito Pérez Galdós","#2f4858"],
-["La clase de griego","Han Kang","#9c2c5a"],
-["El proceso","Franz Kafka","#7a5230"],
+["La clase de griego","Han Kang","#9c2c5a","la_clase_de_griego"],
+["El proceso","Franz Kafka","#7a5230","el_proceso_franz_kafka"],
 ["Demian","Hermann Hesse","#3d405b"],
 ["El castillo","Franz Kafka","#5b8e7d"],
-["La campana de cristal","Sylvia Plath","#c9a227"],
-["La muerte de Iván Illich","León Tolstói","#b5651d"],
+["La campana de cristal","Sylvia Plath","#c9a227","Lacampanadecristal"],
+["La muerte de Iván Illich","León Tolstói","#b5651d","La_muerte_de_Iván_Illich"],
 ["Noches blancas","Fiódor Dostoievski","#1d3557"],
 ["Rebelión en la granja","George Orwell","#a63d2f"],
 ["Crimen y castigo","Fiódor Dostoievski","#4a5759"],
-["El parque","Julio Rubio Gómez","#2a7f62"]
+["El parque","Julio Rubio Gómez","#2a7f62","El_parque"]
 ];
 var books=[],mine=[],covers={},localCovers={};
 try{var cs=localStorage.getItem("libreria-portadas");if(cs)covers=JSON.parse(cs)||{}}catch(e){}
