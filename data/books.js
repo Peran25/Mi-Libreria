@@ -81,7 +81,7 @@ const BOOKS = [
   { id: "crimen-y-castigo", title: "Crimen y castigo", author: "Fiódor Dostoievski", genre: "Novela", color: "#4a5759" },
   { id: "el-parque", title: "El parque", author: "Julio Rubio Gómez", genre: "Novela", color: "#2a7f62", cover: "img/el-parque.jpg" },
   { id: "el-tunel", title: "El túnel", author: "Ernesto Sabato", genre: "Novela", color: "#7a5230" },
-  { id: "la-tregua", title: "La tregua", author: "Mario Benedetti", genre: "Novela", color: "#5b8e7d" },
-  { id: "la-senora-dalloway", title: "La señora Dalloway", author: "Virginia Woolf", genre: "Novela", color: "#9c2c5a" },
-  { id: "memorias-del-subsuelo", title: "Memorias del subsuelo", author: "Fiódor Dostoievski", genre: "Novela", color: "#1d3557" },
+  { id: "la-tregua", title: "La tregua", author: "Mario Benedetti", genre: "Novela", color: "#5b8e7d", cover: "img/la-tregua.jpg" },
+  { id: "la-senora-dalloway", title: "La señora Dalloway", author: "Virginia Woolf", genre: "Novela", color: "#9c2c5a", cover: "img/la-senora-dalloway.jpg" },
+  { id: "memorias-del-subsuelo", title: "Memorias del subsuelo", author: "Fiódor Dostoievski", genre: "Novela", color: "#1d3557", cover: "img/memorias-del-subsuelo.jpg" },
 ];
